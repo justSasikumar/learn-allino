@@ -5,12 +5,12 @@ import { initializeApp } from "firebase/app";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || "AIzaSyD1VipEjIX2KDK3uvHeI9jyHUv7bCpguU0",
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || "interview-kit-login.firebaseapp.com",
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || "interview-kit-login",
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || "interview-kit-login.firebasestorage.app",
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || "341618755192",
+  appId: import.meta.env.VITE_FIREBASE_APP_ID || "1:341618755192:web:0200fb6a09015b1d39cf8d"
 };
 
 // Initialize Firebase
